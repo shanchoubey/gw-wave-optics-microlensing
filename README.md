@@ -1,8 +1,9 @@
 # Wave-Optics Microlensing of Compact Binary Gravitational Waves
-**[Launch Interactive GW Microlensing Explorer](https://shanchoubey26-debug.github.io/gw-wave-optics-microlensing/microlensing_explorer.html)**
+**[Launch Interactive GW Microlensing Explorer](https://shanchoubey26-debug.github.io/gw-wave-optics-microlensing/microlensing_explorer.html)** | **[Read 2-Page Technical Note (PDF)](report/technical_note.pdf)**
+
 A from-scratch Python framework for modeling frequency-domain **3.5PN TaylorF2** gravitational waveforms, **Takahashi–Nakamura wave-optics microlensing** by compact point-mass lenses ($10\,M_\odot\text{--}10^4\,M_\odot$), matched-filter mismatch, and detectability forecasts for Advanced LIGO.
 
-[figures/microlensing_waveform.png]
+<img src="figures/microlensing_waveform.png" alt="Wave-Optics Microlensing" width="100%">
 
 ## Scientific Motivation
 When a gravitational wave from a binary black hole (BBH) or binary neutron star (BNS) passes near a compact object (such as an intermediate-mass black hole or primordial black hole), the gravitational wavelength is comparable to the lens's Schwarzschild radius. Instead of simple geometric magnification, **wave-optics diffraction and interference** imprint frequency-dependent fringes onto the inspiral waveform:
@@ -20,10 +21,10 @@ where $M_{Lz} = M_L(1 + z_L)$ is the redshifted lens mass and $y$ is the dimensi
 ## Key Results
 
 ### Detectability Map Across Lens Parameter Space
-[figures/detectability_map.png]
+<img src="figures/detectability_map.png" alt="Detectability Map" width="85%">
 
 ### Inspiral Signals vs. Advanced LIGO Sensitivity
-[figures/strain_vs_psd.png]
+<img src="figures/strain_vs_psd.png" alt="Strain vs aLIGO PSD" width="85%">
 
 ## Quick Start
 
