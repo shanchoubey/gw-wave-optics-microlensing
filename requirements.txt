@@ -1,0 +1,9 @@
+numpy
+scipy
+mpmath
+matplotlib
+emcee
+corner
+plotly
+jupyter
+pytest
