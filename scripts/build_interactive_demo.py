@@ -149,24 +149,32 @@ def build_explorer():
         paper_bgcolor="#0f172a",
         plot_bgcolor="#1e293b",
         font=dict(family="Inter, Segoe UI, sans-serif", color="#e2e8f0"),
-        height=540,
-        margin=dict(l=60, r=30, t=95, b=95),
+        height=560,
+        margin=dict(l=60, r=30, t=145, b=95),
         title=dict(
             text=(
                 f"Interactive GW Microlensing Explorer  |  "
                 f"M_Lz = 500 M☉,  y = 0.5  →  Mismatch M = {init_mm:.4f}"
             ),
             x=0.5,
-            font=dict(size=15),
+            y=0.96,
+            yanchor="top",
+            font=dict(size=14),
         ),
-        legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1.0),
+        legend=dict(
+            orientation="h",
+            yanchor="top",
+            y=1.18,
+            xanchor="right",
+            x=1.0,
+        ),
         updatemenus=[dict(
             buttons=y_buttons,
             direction="down",
             showactive=True,
             active=1,
             x=0.0, xanchor="left",
-            y=1.18, yanchor="top",
+            y=1.20, yanchor="top",
             bgcolor="#1e293b",
             bordercolor="#38bdf8",
             font=dict(color="#e2e8f0", size=12),
