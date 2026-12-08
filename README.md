@@ -1,6 +1,6 @@
 # Wave-Optics Microlensing of Compact Binary Gravitational Waves
 
-[[https://github.com/shanchoubey/gw-wave-optics-microlensing/actions/workflows/ci.yml/badge.svg]](https://github.com/shanchoubey/gw-wave-optics-microlensing/actions/workflows/ci.yml)
+<a href="https://github.com/shanchoubey/gw-wave-optics-microlensing/actions/workflows/ci.yml"><img src="https://github.com/shanchoubey/gw-wave-optics-microlensing/actions/workflows/ci.yml/badge.svg" alt="Physics Unit Tests"></a>
 
 **[Launch Interactive GW Microlensing Explorer](https://shanchoubey.github.io/assets/microlensing_explorer.html)** | **[Read 2-Page Technical Note (PDF)](report/technical_note.pdf)**
 
