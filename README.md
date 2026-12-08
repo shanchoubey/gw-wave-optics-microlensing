@@ -1,5 +1,8 @@
 # Wave-Optics Microlensing of Compact Binary Gravitational Waves
-**[Launch Interactive GW Microlensing Explorer](https://shanchoubey26-debug.github.io/gw-wave-optics-microlensing/microlensing_explorer.html)** | **[Read 2-Page Technical Note (PDF)](report/technical_note.pdf)**
+
+[[https://github.com/shanchoubey/gw-wave-optics-microlensing/actions/workflows/ci.yml/badge.svg]](https://github.com/shanchoubey/gw-wave-optics-microlensing/actions/workflows/ci.yml)
+
+**[Launch Interactive GW Microlensing Explorer](https://shanchoubey.github.io/assets/microlensing_explorer.html)** | **[Read 2-Page Technical Note (PDF)](report/technical_note.pdf)**
 
 A from-scratch Python framework for modeling frequency-domain **3.5PN TaylorF2** gravitational waveforms, **Takahashi–Nakamura wave-optics microlensing** by compact point-mass lenses ($10\,M_\odot\text{--}10^4\,M_\odot$), matched-filter mismatch, and detectability forecasts for Advanced LIGO.
 
